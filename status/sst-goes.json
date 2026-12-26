@@ -1,0 +1,22 @@
+{
+ "schema": 1,
+ "product": "sst-goes",
+ "title": "GOES-19 daily SST composite (UD ORB)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T14:11:37Z",
+ "began": "2026-12-26T14:11:35Z",
+ "updated": "2026-12-26T08:15:23Z",
+ "hour": "2026-12-25T10:55:06Z",
+ "modelRun": null,
+ "source": "University of Delaware ORB, NOAA GOES-19",
+ "hours": [
+  "2026-12-25T10:55:06Z"
+ ],
+ "files": {
+  "sst-goes.json": {
+   "bytes": 5945991,
+   "sha256": "549a560fff4872276866a3f48925a77d0f5f3d092d5e838c4f6857c6de58eb87"
+  }
+ }
+}
