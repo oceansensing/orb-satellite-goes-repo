@@ -1,0 +1,15 @@
+{
+ "schema": 1,
+ "generated": "2027-01-02T14:11:08Z",
+ "mode": "full",
+ "fates": {
+  "sst-goes": "fresh"
+ },
+ "reasons": {},
+ "built": {},
+ "withheld": {},
+ "deploy": true,
+ "notes": [],
+ "behind": [],
+ "tile_keys": {}
+}

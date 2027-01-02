@@ -1,0 +1,38 @@
+{
+ "schema": 2,
+ "contract": 1,
+ "generated": "2027-01-02T14:11:08Z",
+ "mode": "full",
+ "run": {
+  "id": "53308470279",
+  "url": "https://github.com/oceansensing/orb-satellite-goes-repo/actions/runs/53308470279"
+ },
+ "schedule": {
+  "crons": [
+   "3 2,8,14,20 * * *"
+  ],
+  "longestGapHours": 6.0
+ },
+ "products": {
+  "sst-goes": {
+   "title": "GOES-19 daily SST composite (UD ORB)",
+   "roots": [
+    "sst-goes.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T14:11:08Z",
+   "updated": "2027-01-02T08:15:18Z",
+   "hour": "2027-01-01T10:55:06Z",
+   "modelRun": null,
+   "source": "University of Delaware ORB, NOAA GOES-19",
+   "hours": [
+    "2027-01-01T10:55:06Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 27.27,
+   "nearestOffsetHours": 27.27
+  }
+ }
+}
